@@ -1,4 +1,4 @@
-Quick Start Guide - ROS2-Foxy with Turtlebot3
+## Quick Start Guide - ROS2-Foxy with Turtlebot3
 
 Please Follow the following steps to start to communicate with Turtlebot and manually control.
 
@@ -10,7 +10,7 @@ Please Follow the following steps to start to communicate with Turtlebot and man
 
 The SLAM (Simultaneous Localization and Mapping) is a technique to draw a map by estimating current location in an arbitrary space. The SLAM is a well-known feature of TurtleBot from its predecessors. The video here shows you how accurately TurtleBot3 can draw a map with its compact and affordable platform.
 
-[SLAM Example](https://youtu.be/pJNSxDodhDk?si=4fiu0C76jU591pIo)
+## [SLAM Example](https://youtu.be/pJNSxDodhDk?si=4fiu0C76jU591pIo)
 
 - [ ] 4.1 [Run SLAM Node ](https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/#run-slam-node)
 - [ ] 4.2 [Run Teleoperation Node](https://emanual.robotis.com/docs/en/platform/turtlebot3/slm/#run-slam-node)
@@ -22,7 +22,7 @@ The SLAM (Simultaneous Localization and Mapping) is a technique to draw a map by
 
 The map uses two-dimensional Occupancy Grid Map (OGM), which is commonly used in ROS. The saved map will look like the figure below, where white area is collision free area while black area is occupied and inaccessible area, and gray area represents the unknown area. This map is used for the Navigation.
 
-**Navigation**
+## Navigation
 The map uses two-dimensional Occupancy Grid Map (OGM), which is commonly used in ROS. The saved map will look like the figure below, where white area is collision free area while black area is occupied and inaccessible area, and gray area represents the unknown area. This map is used for the Navigation.
 
 - [ ] 5.1 [Run Navigation Node](https://emanual.robotis.com/docs/en/platform/turtlebot3/navigation/#navigation)
