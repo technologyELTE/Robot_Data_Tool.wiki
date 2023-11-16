@@ -18,7 +18,7 @@ The SLAM (Simultaneous Localization and Mapping) is a technique to draw a map by
 - [ ] 4.5 [Map File](https://emanual.robotis.com/docs/en/platform/turtlebot3/slam/#run-slam-node)
 
 
-![map](uploads/87aed4a98568e2a9c18050f6a490ac2a/map.png)
+![map](https://emanual.robotis.com/assets/images/platform/turtlebot3/slam/map.png)
 
 The map uses two-dimensional Occupancy Grid Map (OGM), which is commonly used in ROS. The saved map will look like the figure below, where white area is collision free area while black area is occupied and inaccessible area, and gray area represents the unknown area. This map is used for the Navigation.
 
