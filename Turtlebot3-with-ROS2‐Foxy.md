@@ -30,4 +30,4 @@ The map uses two-dimensional Occupancy Grid Map (OGM), which is commonly used in
 - [ ] 5.3 Set Navigation Goal
 - [ ] 5.4 Tuning Guide
 
-![tb3_navigation2_rviz_02](uploads/8cc2c00c378001f9dbee602b69ce513f/tb3_navigation2_rviz_02.png)
+![tb3_navigation2_rviz_02](https://emanual.robotis.com/assets/images/platform/turtlebot3/navigation/2d_nav_goal.png)
