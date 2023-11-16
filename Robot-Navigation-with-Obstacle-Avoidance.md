@@ -1,5 +1,5 @@
 ## Python Initial Code for Turtlebot Motion Control
-Initial Python file for Turtlebot3 Motion Control [Download Here](motion_control.py)
+Initial Python file for Turtlebot3 Motion Control [Download Here](https://github.com/technologyELTE/Robot_Data_Tool/blob/main/motion_control.py)
 
 The task is to control the Turtlebot3 from the starting point to reach the goal point. There will be unknown obstacles along the path. 
 You must write your algorithm to navigate the robot to complete the task. You can use any on-the-shelf path planning algorithm.
